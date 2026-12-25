@@ -50,7 +50,7 @@ An e-commerce platform featuring product discovery, customer journeys, order man
 #### ChaloPahad
 A travel and tourism platform designed around travel discovery, trip planning, and customer enquiries.
 
-🌐 Live: https://chalopahad.vercel.app
+🌐 Live: https://devbhoomitaxi.vercel.app
 
 #### Averbyte Technologies
 My IT services and software development agency, focused on web applications, integrations, and digital solutions for businesses.
